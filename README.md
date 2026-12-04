@@ -22,7 +22,7 @@ Linux, Python 3.8+, rsync, cron
 
 ```bash
 sudo apt install rsync python3 cron
-git clone https://github.com/<your-username>/smartbackup-project.git
+git clone https://github.com/Devanshi271/smartbackup-project.git
 cd smartbackup-project
 chmod +x smartbackup.py
 ```
